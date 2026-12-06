@@ -1,6 +1,6 @@
 {
- "version": "1.0.6",
- "notes": "CabinDraw 1.0.6\n- Cam ve hazeran, lamba açılmışsa lamba yerine oturur; cam yalnız delikten görünür.\n- Manuel Freze, kapak ve onay pencerelerinde CABİNPRO yerine CabinDraw.\n- İşlem bildirimleri nesne/Minifix yazısının solunda, aynı satırda ortalı.",
- "filename": "CABINDRAW-1.0.6.cfxupdate",
- "sha256": "E24D7EB4214018D84127D1228672D952C89EEA307A22F7C0648413A186C6BA88"
+ "version": "1.0.7",
+ "notes": "CabinDraw 1.0.7\n- Kabin panelinde köşe birleşim kutucukları (Sol/Sağ Üst, Sol/Sağ Alt; tabla/yan dışta).\n- Logonun yanında sürüm numarası.\n- Genel Tanımlamalar içe aktarmada eski çizim sayacı kaydı engellemiyor.\n- Malzemeler ve sürüm pencerelerinde CabinDraw adı.",
+ "filename": "CABINDRAW-1.0.7.cfxupdate",
+ "sha256": "02298E41AFE46F6B9D3A6025E90FA10C793FC277874AB69967B6BA0AD91CCF1B"
 }
