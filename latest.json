@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "notes": "Silinen malzemeler geri gelmez; Varsayılanlar: Gövde/Kapak/Arkalık kalıcı; ilk açılışta boş sayfa.",
-  "filename": "CABINDRAW-1.0.10.cfxupdate",
-  "sha256": "A8F3B9FFEB1747BBF9F1B3A8BE99EB852D581B6180F794005C5B42189FBDD0DA"
+  "version": "1.0.11",
+  "notes": "3D görünüm akıcı; Ctrl ile çoklu seçim; kapak panelinde tek tık; proje ekranında ızgara yok.",
+  "filename": "CABINDRAW-1.0.11.cfxupdate",
+  "sha256": "616E313567718C96D01EE391AC79F5084668E3ED3E15E00DF2B06AD316163493"
 }
