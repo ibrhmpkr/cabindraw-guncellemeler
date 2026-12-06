@@ -1,6 +1,6 @@
 {
- "version": "1.0.8",
- "notes": "CabinDraw 1.0.8\n- Ayarlar → Genel Tanımlamalar → Sayaçlar: \"Çizim numarası ön eki\" (varsayılan NO). Çizim No alanında, JPEG etiketinde ve proje kayıt klasörü adlarında kullanılır.",
- "filename": "CABINDRAW-1.0.8.cfxupdate",
- "sha256": "A56A213231A9C38EE5E08E9F40EEA74EF8DDF98FA603686A8DF96DFD3EA569B8"
+ "version": "1.0.9",
+ "notes": "CabinDraw 1.0.9\n- Çizim sayacı her ön ek için ayrı: yeni ön ekle numara 1'den başlayabilir; NO sayacı korunur.",
+ "filename": "CABINDRAW-1.0.9.cfxupdate",
+ "sha256": "3E9581D5E5CF6B4DE78C7B4CEB3A915836BCD1BCE8ECBD6C97000FF9502B7D65"
 }
