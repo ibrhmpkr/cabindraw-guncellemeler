@@ -1,6 +1,6 @@
 {
- "version": "1.0.9",
- "notes": "CabinDraw 1.0.9\n- Çizim sayacı her ön ek için ayrı: yeni ön ekle numara 1'den başlayabilir; NO sayacı korunur.",
- "filename": "CABINDRAW-1.0.9.cfxupdate",
- "sha256": "3E9581D5E5CF6B4DE78C7B4CEB3A915836BCD1BCE8ECBD6C97000FF9502B7D65"
+  "version": "1.0.10",
+  "notes": "Silinen malzemeler geri gelmez; Varsayılanlar: Gövde/Kapak/Arkalık kalıcı; ilk açılışta boş sayfa.",
+  "filename": "CABINDRAW-1.0.10.cfxupdate",
+  "sha256": "A8F3B9FFEB1747BBF9F1B3A8BE99EB852D581B6180F794005C5B42189FBDD0DA"
 }
