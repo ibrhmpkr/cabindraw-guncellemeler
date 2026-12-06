@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
- "notes": "CabinDraw 1.0.2\n- Yeni açılış animasyonu: turuncu ve yeşil yarılar birleşir, C çizilir, D belirir, CabinDraw yazısı yükselir.",
- "filename": "CABINDRAW-1.0.2.cfxupdate",
- "sha256": "878700EDCB83405FC8B72E951F1D245E74A63FBD23A355011E9574E2373F554C"
+ "version": "1.0.3",
+ "notes": "CabinDraw 1.0.3\n- Açılış CabinPro gibi masaüstünde yuvarlak pencerede; ekranı kaplamaz.\n- \"Program kapansın mı?\" penceresi ortada ve CabinDraw adıyla açılır.\n- Zemin ızgarası çizimdeki tüm parçaların en dış ölçüsüne göre büyür.\n- İşlem bildirimleri alt çubukta, nesne sayısının solunda.",
+ "filename": "CABINDRAW-1.0.3.cfxupdate",
+ "sha256": "C8FC738731E1E08D070652333947713950038CFD1227B044F3700AB42F7B2C82"
 }
