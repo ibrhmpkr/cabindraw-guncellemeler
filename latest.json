@@ -1,6 +1,6 @@
 {
- "version": "1.0.5",
- "notes": "CabinDraw 1.0.5\n- Kapaktaki cam yeri 3D çizimde görünür; Manuel Freze ekranında cam yerine tıklayınca Cam yeri penceresi açılır.\n- Boydan boya kesilen freze alanları için dolgu seçimi: düz cam, füme cam, bronz cam, hazeran, boş (yalnız görünüm; üretim değişmez).\n- F tuşu seçili parçanın Manuel Freze penceresini açar (Ayarlar → Kısayollar listesinde).\n- Müşteri adı gibi yazı alanlarında harf tuşları kısayol olarak çalışmaz.",
- "filename": "CABINDRAW-1.0.5.cfxupdate",
- "sha256": "5B8F7BE11B804DE72953C3FE542933365E050754FBBA7B7F3FD28D1191F5AB53"
+ "version": "1.0.6",
+ "notes": "CabinDraw 1.0.6\n- Cam ve hazeran, lamba açılmışsa lamba yerine oturur; cam yalnız delikten görünür.\n- Manuel Freze, kapak ve onay pencerelerinde CABİNPRO yerine CabinDraw.\n- İşlem bildirimleri nesne/Minifix yazısının solunda, aynı satırda ortalı.",
+ "filename": "CABINDRAW-1.0.6.cfxupdate",
+ "sha256": "E24D7EB4214018D84127D1228672D952C89EEA307A22F7C0648413A186C6BA88"
 }
