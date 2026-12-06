@@ -1,6 +1,6 @@
 {
- "version": "1.0.3",
- "notes": "CabinDraw 1.0.3\n- Açılış CabinPro gibi masaüstünde yuvarlak pencerede; ekranı kaplamaz.\n- \"Program kapansın mı?\" penceresi ortada ve CabinDraw adıyla açılır.\n- Zemin ızgarası çizimdeki tüm parçaların en dış ölçüsüne göre büyür.\n- İşlem bildirimleri alt çubukta, nesne sayısının solunda.",
- "filename": "CABINDRAW-1.0.3.cfxupdate",
- "sha256": "C8FC738731E1E08D070652333947713950038CFD1227B044F3700AB42F7B2C82"
+ "version": "1.0.4",
+ "notes": "CabinDraw 1.0.4\n- Güncellemeler artık küçük (yalnız program dosyaları); önceden arka planda indirilir, Evet deyince program kapanıp güncellenir ve kendiliğinden açılır.\n- Açılıştaki \"Şablon işlemi zaman aşımına uğradı\" uyarısı giderildi; şablon klasörü programın veri klasöründe.",
+ "filename": "CABINDRAW-1.0.4.cfxupdate",
+ "sha256": "90BF9835B66A73B8CA082CD399C5511161BFDDEF629C7AA8DFD85A9E70564CF0"
 }
