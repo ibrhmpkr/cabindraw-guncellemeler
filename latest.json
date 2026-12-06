@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "notes": "3D görünüm akıcı; Ctrl ile çoklu seçim; kapak panelinde tek tık; proje ekranında ızgara yok.",
-  "filename": "CABINDRAW-1.0.11.cfxupdate",
-  "sha256": "616E313567718C96D01EE391AC79F5084668E3ED3E15E00DF2B06AD316163493"
+  "version": "1.0.12",
+  "notes": "Döndürürken iç parçaların görünmesi düzeltildi.",
+  "filename": "CABINDRAW-1.0.12.cfxupdate",
+  "sha256": "141FE4E6241AD8F3D5DC9B81FF408EAEA11302615B6A48E644F748B36FBE3022"
 }
