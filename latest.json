@@ -1,6 +1,6 @@
 {
- "version": "1.0.7",
- "notes": "CabinDraw 1.0.7\n- Kabin panelinde köşe birleşim kutucukları (Sol/Sağ Üst, Sol/Sağ Alt; tabla/yan dışta).\n- Logonun yanında sürüm numarası.\n- Genel Tanımlamalar içe aktarmada eski çizim sayacı kaydı engellemiyor.\n- Malzemeler ve sürüm pencerelerinde CabinDraw adı.",
- "filename": "CABINDRAW-1.0.7.cfxupdate",
- "sha256": "02298E41AFE46F6B9D3A6025E90FA10C793FC277874AB69967B6BA0AD91CCF1B"
+ "version": "1.0.8",
+ "notes": "CabinDraw 1.0.8\n- Ayarlar → Genel Tanımlamalar → Sayaçlar: \"Çizim numarası ön eki\" (varsayılan NO). Çizim No alanında, JPEG etiketinde ve proje kayıt klasörü adlarında kullanılır.",
+ "filename": "CABINDRAW-1.0.8.cfxupdate",
+ "sha256": "A56A213231A9C38EE5E08E9F40EEA74EF8DDF98FA603686A8DF96DFD3EA569B8"
 }
