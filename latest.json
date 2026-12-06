@@ -1,6 +1,6 @@
 {
- "version": "1.0.4",
- "notes": "CabinDraw 1.0.4\n- Güncellemeler artık küçük (yalnız program dosyaları); önceden arka planda indirilir, Evet deyince program kapanıp güncellenir ve kendiliğinden açılır.\n- Açılıştaki \"Şablon işlemi zaman aşımına uğradı\" uyarısı giderildi; şablon klasörü programın veri klasöründe.",
- "filename": "CABINDRAW-1.0.4.cfxupdate",
- "sha256": "90BF9835B66A73B8CA082CD399C5511161BFDDEF629C7AA8DFD85A9E70564CF0"
+ "version": "1.0.5",
+ "notes": "CabinDraw 1.0.5\n- Kapaktaki cam yeri 3D çizimde görünür; Manuel Freze ekranında cam yerine tıklayınca Cam yeri penceresi açılır.\n- Boydan boya kesilen freze alanları için dolgu seçimi: düz cam, füme cam, bronz cam, hazeran, boş (yalnız görünüm; üretim değişmez).\n- F tuşu seçili parçanın Manuel Freze penceresini açar (Ayarlar → Kısayollar listesinde).\n- Müşteri adı gibi yazı alanlarında harf tuşları kısayol olarak çalışmaz.",
+ "filename": "CABINDRAW-1.0.5.cfxupdate",
+ "sha256": "5B8F7BE11B804DE72953C3FE542933365E050754FBBA7B7F3FD28D1191F5AB53"
 }
