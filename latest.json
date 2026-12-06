@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
- "notes": "CabinDraw 1.0.1\n- Başlıkta Proje fiyatı (₺) ve Optimize Et.\n- Ayarlar ekranında Güncelleme (program içi güncelleme denetimi).\n- Güncellemeler artık ibrhmpkr/cabindraw-guncellemeler deposundan gelir.",
- "filename": "CABINDRAW-1.0.1.cfxupdate",
- "sha256": "326267CD2CBA53C156E4A51DA77F439735E9CB99CF8CF5BE28E48CA0BDCEFE78"
+ "version": "1.0.2",
+ "notes": "CabinDraw 1.0.2\n- Yeni açılış animasyonu: turuncu ve yeşil yarılar birleşir, C çizilir, D belirir, CabinDraw yazısı yükselir.",
+ "filename": "CABINDRAW-1.0.2.cfxupdate",
+ "sha256": "878700EDCB83405FC8B72E951F1D245E74A63FBD23A355011E9574E2373F554C"
 }
