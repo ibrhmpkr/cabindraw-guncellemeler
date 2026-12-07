@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "notes": "WebGL2 çizim hızlandırması: yüzeyler ekran kartında çizilir. Seçim, ölçüler ve SCX üretimi korunur.",
-  "filename": "CABINDRAW-1.0.14.cfxupdate",
-  "sha256": "85C398BEAB3279404101463DD32ACDFA4C02A941859C8A2F96E170F6BDA3C78B"
+  "version": "1.0.15",
+  "notes": "Çizim geometrisi ekran kartında saklanır; döndürme sırasında tekrar hesaplama ve yükleme azaltılır. Seçim, ölçüler ve SCX üretimi korunur.",
+  "filename": "CABINDRAW-1.0.15.cfxupdate",
+  "sha256": "63CCF6A6DF3459C25E6167F84D7B275C3E06E6056F853B22ABEE8C080BB3F21D"
 }
