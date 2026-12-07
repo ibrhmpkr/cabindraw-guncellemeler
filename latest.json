@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "notes": "SCX geometri doğrulaması, çekmece yanı ve JPEG makine yönü düzeltildi. Eski çıktıları yeniden oluşturun.",
-  "filename": "CABINDRAW-1.0.13.cfxupdate",
-  "sha256": "FC2807EB4E0892124FAC2FBFAB242913D7001302FB9FFC612C1F3B9BDC82E702"
+  "version": "1.0.14",
+  "notes": "WebGL2 çizim hızlandırması: yüzeyler ekran kartında çizilir. Seçim, ölçüler ve SCX üretimi korunur.",
+  "filename": "CABINDRAW-1.0.14.cfxupdate",
+  "sha256": "85C398BEAB3279404101463DD32ACDFA4C02A941859C8A2F96E170F6BDA3C78B"
 }
