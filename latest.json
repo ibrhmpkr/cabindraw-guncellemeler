@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "notes": "Döndürürken iç parçaların görünmesi düzeltildi.",
-  "filename": "CABINDRAW-1.0.12.cfxupdate",
-  "sha256": "141FE4E6241AD8F3D5DC9B81FF408EAEA11302615B6A48E644F748B36FBE3022"
+  "version": "1.0.13",
+  "notes": "SCX geometri doğrulaması, çekmece yanı ve JPEG makine yönü düzeltildi. Eski çıktıları yeniden oluşturun.",
+  "filename": "CABINDRAW-1.0.13.cfxupdate",
+  "sha256": "FC2807EB4E0892124FAC2FBFAB242913D7001302FB9FFC612C1F3B9BDC82E702"
 }
