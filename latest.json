@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "notes": "Çizim geometrisi ekran kartında saklanır; döndürme sırasında tekrar hesaplama ve yükleme azaltılır. Seçim, ölçüler ve SCX üretimi korunur.",
-  "filename": "CABINDRAW-1.0.15.cfxupdate",
-  "sha256": "63CCF6A6DF3459C25E6167F84D7B275C3E06E6056F853B22ABEE8C080BB3F21D"
+  "version": "1.0.16",
+  "notes": "İskelet görünüşündeki donma giderildi. Ctrl+R yenilemesi engellendi. Malzeme görselleri kayıpsız küçültülür ve liste küçük önizlemeler kullanır.",
+  "filename": "CABINDRAW-1.0.16.cfxupdate",
+  "sha256": "69D47578EECA95562AB78A6F07DB0CD1F84B57093FAA746EF8B12BA9D6FA1135"
 }
