@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "notes": "İskelet görünüşünde gereksiz fare çizimleri kaldırıldı. Döndürme olayları birleştirildi; bağlantı geometrisi tekrar kullanılarak işlem yükü azaltıldı.",
-  "filename": "CABINDRAW-1.0.17.cfxupdate",
-  "sha256": "7F9E7CD79268373B92C62B11A88B2AD8BC55F3B8036B47E38D856BB514689859"
+  "version": "1.0.18",
+  "notes": "İskelet gizli çizgileri ve minifix, kavela, raf pimi, ray, menteşe çizimleri ekran kartına taşındı. Kamera hareketinde GPU geometrisi tekrar kullanılır.",
+  "filename": "CABINDRAW-1.0.18.cfxupdate",
+  "sha256": "C8D0F072C08288554C84F54D00823EB19142EA899723F3019DD6FB51D8D31AA7"
 }
