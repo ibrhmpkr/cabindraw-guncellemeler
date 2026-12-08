@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "notes": "İskelet görünüşündeki donma giderildi. Ctrl+R yenilemesi engellendi. Malzeme görselleri kayıpsız küçültülür ve liste küçük önizlemeler kullanır.",
-  "filename": "CABINDRAW-1.0.16.cfxupdate",
-  "sha256": "69D47578EECA95562AB78A6F07DB0CD1F84B57093FAA746EF8B12BA9D6FA1135"
+  "version": "1.0.17",
+  "notes": "İskelet görünüşünde gereksiz fare çizimleri kaldırıldı. Döndürme olayları birleştirildi; bağlantı geometrisi tekrar kullanılarak işlem yükü azaltıldı.",
+  "filename": "CABINDRAW-1.0.17.cfxupdate",
+  "sha256": "7F9E7CD79268373B92C62B11A88B2AD8BC55F3B8036B47E38D856BB514689859"
 }
