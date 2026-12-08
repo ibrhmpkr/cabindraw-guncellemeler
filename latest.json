@@ -1,6 +1,6 @@
 {
-  "version": "1.0.26",
-  "notes": "Kapatma düğmesinin tıklama alanı sağ üst köşeye uzatıldı. Projede XYZ çizgileri kaldırıldı, seçim ve döndürmedeki gereksiz sahne eşitlemeleri azaltıldı. Kabin taşırken köşe ve kenar yakalama eklendi.",
-  "filename": "CABINDRAW-1.0.26.cfxupdate",
-  "sha256": "0EFE699EE35408432313DA93BA86BB25A3083EFAFE9DB0191EC3DB342B730F13"
+  "version": "1.0.27",
+  "notes": "LED kanalı, radius ve L kapak renk/PVC görünümü düzeltildi. Arkalık silme, lambalı kanal, tutulan bağlantının kırmızı vurgusu ve otomatik iç yön düzeltmeleri eklendi. Dönüşte renkler korunur, tekrarlanan hesaplar azaltılır.",
+  "filename": "CABINDRAW-1.0.27.cfxupdate",
+  "sha256": "FE008F4207D12EE5A6EA045B4632539FA65A80FB7F725F494B2FD0ECFA7D1376"
 }
