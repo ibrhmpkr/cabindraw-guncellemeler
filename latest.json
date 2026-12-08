@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25",
-  "notes": "Proje ekranında kabin kopyalama/yapıştırma, Space ile 90° döndürme, alttaki Döndür düğmesi ve sağ tık Aynala menüsü düzeltildi. Aynalama tek adımda geri alınabilir.",
-  "filename": "CABINDRAW-1.0.25.cfxupdate",
-  "sha256": "63CDAD5EE42DAE11F8C544A417B8303164497F553F58952F626796391DD32602"
+  "version": "1.0.26",
+  "notes": "Kapatma düğmesinin tıklama alanı sağ üst köşeye uzatıldı. Projede XYZ çizgileri kaldırıldı, seçim ve döndürmedeki gereksiz sahne eşitlemeleri azaltıldı. Kabin taşırken köşe ve kenar yakalama eklendi.",
+  "filename": "CABINDRAW-1.0.26.cfxupdate",
+  "sha256": "0EFE699EE35408432313DA93BA86BB25A3083EFAFE9DB0191EC3DB342B730F13"
 }
