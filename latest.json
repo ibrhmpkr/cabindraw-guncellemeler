@@ -1,6 +1,6 @@
 {
-  "version": "1.0.21",
-  "notes": "Dikdörtgen aynı başlangıç köşesinden fare ve bakışa göre yüzey, zemin ve yan düzlemlere geçer. Alt ölçü kutusu çizimi canlı gösterir; yazmaya başlayınca özel ölçüye, fare yeniden hareket edince canlı ölçüye döner. Hassas ölçüler ve tek en yakalama korunur.",
-  "filename": "CABINDRAW-1.0.21.cfxupdate",
-  "sha256": "FA9CB5DF5BD944497EB63FC29C98DDD7B66C4088419B100E583C03B5313B3126"
+  "version": "1.0.22",
+  "notes": "Kabinsiz serbest yüzeylerde it/çek geri alma ve yineleme düzeltildi. Birden fazla CabinDraw penceresi açılabilir; otomatik yedekleri ayrıdır. Ortak katalog değişiklikleri birleştirilir; açık dosyaya başka pencereden yazma engellenir.",
+  "filename": "CABINDRAW-1.0.22.cfxupdate",
+  "sha256": "84750CDF861810084A55808002F429C3DF2542ACB84F37A40CEB3F499FE537DC"
 }
