@@ -1,6 +1,6 @@
 {
-  "version": "1.0.22",
-  "notes": "Kabinsiz serbest yüzeylerde it/çek geri alma ve yineleme düzeltildi. Birden fazla CabinDraw penceresi açılabilir; otomatik yedekleri ayrıdır. Ortak katalog değişiklikleri birleştirilir; açık dosyaya başka pencereden yazma engellenir.",
-  "filename": "CABINDRAW-1.0.22.cfxupdate",
-  "sha256": "84750CDF861810084A55808002F429C3DF2542ACB84F37A40CEB3F499FE537DC"
+  "version": "1.0.23",
+  "notes": "Malzeme paletindeki renkler 3D görünüşe uygulanır. Seçili parçalar malzeme rengini korur; palet değişiklikleri çizime yansır.",
+  "filename": "CABINDRAW-1.0.23.cfxupdate",
+  "sha256": "50F698D9F3DD917EFAB10E103A839CA5C1EC197288F173AA1EB4A75BE738CC3F"
 }
