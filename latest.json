@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24",
-  "notes": "Doğrudan GPU sunumu: her karede Canvas görüntü kopyası kaldırıldı. Seçim, ölçü çizgileri, kılavuzlar ve araç önizlemeleri GPU üzerinde çizilir; yazılar önbellekte tutulur. Görüntü kaydı ve yedek çizici korunur.",
-  "filename": "CABINDRAW-1.0.24.cfxupdate",
-  "sha256": "A92A5C2A92E6B6FCEAE0A648AB52D41BA8B27C356C01B17949E7513A64AD9A7F"
+  "version": "1.0.25",
+  "notes": "Proje ekranında kabin kopyalama/yapıştırma, Space ile 90° döndürme, alttaki Döndür düğmesi ve sağ tık Aynala menüsü düzeltildi. Aynalama tek adımda geri alınabilir.",
+  "filename": "CABINDRAW-1.0.25.cfxupdate",
+  "sha256": "63CDAD5EE42DAE11F8C544A417B8303164497F553F58952F626796391DD32602"
 }
