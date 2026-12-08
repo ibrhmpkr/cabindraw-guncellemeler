@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "notes": "İlk açılışta büyük malzeme kataloğu sıkıştırması arka plana taşındı ve görünmeyen eski 3D önizlemenin gereksiz çizimi durduruldu. Bekleyen katalog kayıtları tamamlanmadan program kapanmaz. Mevcut WebGL çizimi korunur.",
-  "filename": "CABINDRAW-1.0.20.cfxupdate",
-  "sha256": "23E82C6B8D83DF4264DE22E2D3161BB482CEF3AB75851BF88699C470D4A2AE7C"
+  "version": "1.0.21",
+  "notes": "Dikdörtgen aynı başlangıç köşesinden fare ve bakışa göre yüzey, zemin ve yan düzlemlere geçer. Alt ölçü kutusu çizimi canlı gösterir; yazmaya başlayınca özel ölçüye, fare yeniden hareket edince canlı ölçüye döner. Hassas ölçüler ve tek en yakalama korunur.",
+  "filename": "CABINDRAW-1.0.21.cfxupdate",
+  "sha256": "FA9CB5DF5BD944497EB63FC29C98DDD7B66C4088419B100E583C03B5313B3126"
 }
