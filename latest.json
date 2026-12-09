@@ -1,6 +1,6 @@
 {
-  "version": "1.0.27",
-  "notes": "LED kanalı, radius ve L kapak renk/PVC görünümü düzeltildi. Arkalık silme, lambalı kanal, tutulan bağlantının kırmızı vurgusu ve otomatik iç yön düzeltmeleri eklendi. Dönüşte renkler korunur, tekrarlanan hesaplar azaltılır.",
-  "filename": "CABINDRAW-1.0.27.cfxupdate",
-  "sha256": "FE008F4207D12EE5A6EA045B4632539FA65A80FB7F725F494B2FD0ECFA7D1376"
+  "version": "1.0.28",
+  "notes": "1.0.28 — Dikdörtgenden oluşturulan parçalar, arkalık payı ve kabin boyutlandırma/geri alma düzeltmeleri. Tam milimetre ölçüler, belirgin düzenleme seçimi ve çizim çerçevesi. Minifix/kavela ayrı seçim, taşıma ve silme; bağlantıların korunması. Malzeme kaydında pencere açık kalır. Özellik paneli ve ölçü girişi iyileştirildi.",
+  "filename": "CABINDRAW-1.0.28.cfxupdate",
+  "sha256": "AFE80D186F0D47CD7898A18EA57FC57B1D89F390F5FE9B2C6B553BBA89EF1051"
 }
