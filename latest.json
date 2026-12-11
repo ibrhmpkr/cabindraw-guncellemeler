@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.34.cfxupdate",
-  "sha256": "E45D84D17B46061C0234A794E5FBC3147E346605353025B315973A8933E8E55C",
-  "version": "1.0.34",
-  "notes": "1.0.34 — Ayarlar menüsünde Depolama simgesi eklendi. Açılış penceresinin kenarları pürüzsüz yapıldı ve etrafına CabinPro gibi gölge eklendi."
+  "filename": "CABINDRAW-1.0.35.cfxupdate",
+  "sha256": "397A96CC40A918238A81EBE66ADF6896C1A2770487263151BF6130E9979C1D93",
+  "version": "1.0.35",
+  "notes": "1.0.35 — Dikdörtgenle oluşturulan yan paneller aynı konum ve ölçülerle kapağa dönüştürülür. Kapak özellikleri, menteşe ve karşılık delikleri ile SCX yönü desteklenir. Özel bağlantıyla gövde parçasına dönüşmüş dikdörtgenlerin kapak dönüşümü düzeltildi. 1.0.34 iyileştirmeleri korunur."
 }
