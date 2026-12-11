@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.33.cfxupdate",
-  "sha256": "3380B12C35D4C8A489B81D9129E7F5B75633C5E9EBC71BBA30D1A45C9AA6DA94",
-  "version": "1.0.33",
-  "notes": "1.0.33 — Ctrl ile seçilen parçalar birlikte taşınır; ölçü girişi ve geri alma tüm seçime uygulanır. Shift basılıyken ölçü alanına rakam yazılması düzeltildi. Özel bağlantılarda ve köşe dolabının ön/arka kenarlarında minifix Alt/Üst yönleri düzeltildi; 3D ve SCX çıktısı uyumlu hale getirildi."
+  "filename": "CABINDRAW-1.0.34.cfxupdate",
+  "sha256": "E45D84D17B46061C0234A794E5FBC3147E346605353025B315973A8933E8E55C",
+  "version": "1.0.34",
+  "notes": "1.0.34 — Ayarlar menüsünde Depolama simgesi eklendi. Açılış penceresinin kenarları pürüzsüz yapıldı ve etrafına CabinPro gibi gölge eklendi."
 }
