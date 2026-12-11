@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.31.cfxupdate",
-  "sha256": "7159643C913545DD3693DEEA53B65380C7AB625083178CBCA0AF29BDA6CD44FD",
-  "version": "1.0.31",
-  "notes": "1.0.31 — CabinPro özellik aktarımı: üst/orta Gola, ayak-baza alt çekmecesi, Smart Box, Blum HF, desen yönü ve orantılı doku, depolama ekranı, kulp işlemleri ve canlı 3D önizlemeler. MK grubu birlikte taşınır/silinir; tek minifix ve kavela bağımsız kalır. Karma arkalıkta iç parça payı, gizlenen parçaları gösterme ve arkalık alan seçimi düzeltildi. SCX üretim yönü kontrolleri korundu."
+  "filename": "CABINDRAW-1.0.32.cfxupdate",
+  "sha256": "161341F690E08D7E17BDE71FD10D1D598F6CFB49E32F9D59D5A91E4957A87116",
+  "version": "1.0.32",
+  "notes": "1.0.32 — Manuel/kopyalanan parça özellikleri kompaktlaştırıldı. Çiftli minifix Alt/Üst yönleri 3D ve SCX çıktısında düzeltildi; kenardan43mm korunur. Karma arkalıkta dikme ve yatay bölme payları düzeltildi. Taşı aracı seçili parçayı korur; yüzey üzerinde otomatik eksen hizalama ve Shift basılı ölçü girişi çalışır. Ctrl+S Kaydet eklendi; Ayarlar/Kısayollar üzerinden değiştirilebilir."
 }
