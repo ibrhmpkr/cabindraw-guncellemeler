@@ -1,6 +1,6 @@
 {
-  "version": "1.0.29",
-  "notes": "1.0.29 — Aynı düzlemli parçalarda çiftli minifix: iki tarafta kenardan 43 mm ve uyumlu SCX delikleri. MK ara bağlantıları uç mesafeleri arasında eşit dağıtılır. Köşe birleşim kısayolları, bağlantı aktarımı/malzeme ve İt/Çek metre kılavuzuna yapışma düzeltildi.",
-  "filename": "CABINDRAW-1.0.29.cfxupdate",
-  "sha256": "6C4CE75733867BFF7DC9F178EDA50C057CE690B64D0FF2F130B2827BC25EEA0E"
+  "filename": "CABINDRAW-1.0.30.cfxupdate",
+  "sha256": "C71C0D9DAEA76EEA97E283525EF936B5DF6035F65393ACC5FB1AF169CD5DCA5C",
+  "version": "1.0.30",
+  "notes": "1.0.30 — CabinCut 1.43 entegrasyonu. Karma dolap açıklıklarına standart arkalık, dört yönde kanal tamamlama ve arkalık özellikleri. Manuel parçayı kapak/raf/bölmeye dönüştürme. Dikdörtgen çizim düzlemi ve iki manuel parça arasındaki minifix/kavela seçme, taşıma, silme düzeltmeleri. Minifix yön göstergesi, malzeme ve üretim kanal uçları iyileştirildi."
 }
