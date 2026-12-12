@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.38.cfxupdate",
-  "sha256": "9BF5FDA2699848FF1825522F70A19D5E0DA00AD106BBC4F23B7B8FAE72DA6DE7",
-  "version": "1.0.38",
-  "notes": "1.0.38 — SCX PVC/pusher yönü ve dikey parça ölçü sırası düzeltildi. Çizilmiş parçaların kapalı kenarlarında kalan PVC kaldırıldı. SCX arama vurgusu ve Hatalar → Git seçimi düzeltildi; dönüşmüş kapakların gereksiz sınır uyarıları giderildi."
+  "filename": "CABINDRAW-1.0.39.cfxupdate",
+  "sha256": "702D75276E5C05CB6EC23F119A97D35BCA5EABD496BF57ACD38618811C868C77",
+  "version": "1.0.39",
+  "notes": "1.0.39 — Normal ve yan arkalıkların kapattığı kenarlardaki PVC kontrolü tüm iç parçalara uygulandı. Kısaltılmış arkalıklarda kanal alanı dikkate alınır; 3D görünüm, kesim listesi ve SCX aynı PVC sonucunu kullanır."
 }
