@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.40.cfxupdate",
-  "sha256": "9BFD10B42663FB680690CC993A81CEBB9DB8ECEDA0915E61171E55661B3F8F2A",
-  "version": "1.0.40",
-  "notes": "1.0.40 — SCX aramasının kırmızı vurgusu ekranı döndürme, kaydırma ve yakınlaştırma sırasında korunur; Esc ile temizlenir."
+  "filename": "CABINDRAW-1.0.41.cfxupdate",
+  "sha256": "FA3AF26EEAB2A26A0A519C7CD50A536B7698989C4E37DD32EDBD6FADB27AB056",
+  "version": "1.0.41",
+  "notes": "1.0.41 — Malzeme resmi yüklerken Kaydet düğmesinin sıkıştırma kuyruğunu bekleyerek pasif kalması giderildi. Malzeme satırı ve renk kartına çift tıklayınca düzenleme açılır."
 }
