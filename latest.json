@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.36.cfxupdate",
-  "sha256": "7FFF823ACEAFAD7144F9A7DF5AE714FBD55C32D4A41AD580F6C15D417E3E78E0",
-  "version": "1.0.36",
-  "notes": "1.0.36 — Yan yöne bakan kapağın geniş yüzeyinin PVC rengiyle turuncu görünmesi düzeltildi. PVC bantları yalnız ince kenarlarda gösterilir; kapak malzemesi, ölçüleri ve menteşe işlemleri korunur."
+  "filename": "CABINDRAW-1.0.37.cfxupdate",
+  "sha256": "B36F9966D046C6EF6130962D32951999D9C2F71C7F1B87C4768F7D918E06EBE1",
+  "version": "1.0.37",
+  "notes": "1.0.37 — Değen parçalara freze yap işleminde tam kesilen bölgeler tarama yerine konturdan kesilerek düşürülür. Kenar ve köşe kesişimleri ile SCX takım yolları düzeltildi."
 }
