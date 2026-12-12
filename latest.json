@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.41.cfxupdate",
-  "sha256": "FA3AF26EEAB2A26A0A519C7CD50A536B7698989C4E37DD32EDBD6FADB27AB056",
-  "version": "1.0.41",
-  "notes": "1.0.41 — Malzeme resmi yüklerken Kaydet düğmesinin sıkıştırma kuyruğunu bekleyerek pasif kalması giderildi. Malzeme satırı ve renk kartına çift tıklayınca düzenleme açılır."
+  "filename": "CABINDRAW-1.0.42.cfxupdate",
+  "sha256": "74310385282D85BE8A396A0EE053B017DD987637785C7A026D9C39E55DBE02E1",
+  "version": "1.0.42",
+  "notes": "1.0.42 — Katalog, ayarlar ve otomatik kayıtlar programın Veriler klasörüne geçirilir. Eski kayıtlar yedeklenerek korunur. Tarayıcının 10 MB kayıt sınırı kaldırılır."
 }
