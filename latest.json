@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.35.cfxupdate",
-  "sha256": "397A96CC40A918238A81EBE66ADF6896C1A2770487263151BF6130E9979C1D93",
-  "version": "1.0.35",
-  "notes": "1.0.35 — Dikdörtgenle oluşturulan yan paneller aynı konum ve ölçülerle kapağa dönüştürülür. Kapak özellikleri, menteşe ve karşılık delikleri ile SCX yönü desteklenir. Özel bağlantıyla gövde parçasına dönüşmüş dikdörtgenlerin kapak dönüşümü düzeltildi. 1.0.34 iyileştirmeleri korunur."
+  "filename": "CABINDRAW-1.0.36.cfxupdate",
+  "sha256": "7FFF823ACEAFAD7144F9A7DF5AE714FBD55C32D4A41AD580F6C15D417E3E78E0",
+  "version": "1.0.36",
+  "notes": "1.0.36 — Yan yöne bakan kapağın geniş yüzeyinin PVC rengiyle turuncu görünmesi düzeltildi. PVC bantları yalnız ince kenarlarda gösterilir; kapak malzemesi, ölçüleri ve menteşe işlemleri korunur."
 }
