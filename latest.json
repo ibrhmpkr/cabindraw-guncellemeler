@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.39.cfxupdate",
-  "sha256": "702D75276E5C05CB6EC23F119A97D35BCA5EABD496BF57ACD38618811C868C77",
-  "version": "1.0.39",
-  "notes": "1.0.39 — Normal ve yan arkalıkların kapattığı kenarlardaki PVC kontrolü tüm iç parçalara uygulandı. Kısaltılmış arkalıklarda kanal alanı dikkate alınır; 3D görünüm, kesim listesi ve SCX aynı PVC sonucunu kullanır."
+  "filename": "CABINDRAW-1.0.40.cfxupdate",
+  "sha256": "9BFD10B42663FB680690CC993A81CEBB9DB8ECEDA0915E61171E55661B3F8F2A",
+  "version": "1.0.40",
+  "notes": "1.0.40 — SCX aramasının kırmızı vurgusu ekranı döndürme, kaydırma ve yakınlaştırma sırasında korunur; Esc ile temizlenir."
 }
