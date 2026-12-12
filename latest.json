@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.37.cfxupdate",
-  "sha256": "B36F9966D046C6EF6130962D32951999D9C2F71C7F1B87C4768F7D918E06EBE1",
-  "version": "1.0.37",
-  "notes": "1.0.37 — Değen parçalara freze yap işleminde tam kesilen bölgeler tarama yerine konturdan kesilerek düşürülür. Kenar ve köşe kesişimleri ile SCX takım yolları düzeltildi."
+  "filename": "CABINDRAW-1.0.38.cfxupdate",
+  "sha256": "9BF5FDA2699848FF1825522F70A19D5E0DA00AD106BBC4F23B7B8FAE72DA6DE7",
+  "version": "1.0.38",
+  "notes": "1.0.38 — SCX PVC/pusher yönü ve dikey parça ölçü sırası düzeltildi. Çizilmiş parçaların kapalı kenarlarında kalan PVC kaldırıldı. SCX arama vurgusu ve Hatalar → Git seçimi düzeltildi; dönüşmüş kapakların gereksiz sınır uyarıları giderildi."
 }
