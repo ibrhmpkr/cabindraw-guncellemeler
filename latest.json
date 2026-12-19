@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.45.cfxupdate",
-  "sha256": "538BAA5C32D040B52308DFCAFD94AB9B502F773D38F19A3AD8CEBC656C48E493",
-  "version": "1.0.45",
-  "notes": "1.0.45 — Döndürme yeniden akıcı. Açılış gölgesi CabinPro ile aynı. Yatay tabladan yapılan kapak kesimde doğru yönde. CabinCut 1.48; Optimize Et listesinde Parça adı sütunu; CabinCut hata verince kapanır ve güncel listeyi açar."
+  "filename": "CABINDRAW-1.0.46.cfxupdate",
+  "sha256": "B5D923A81243F12DA7C7EA7C06D1A00C344F0FBF649E6882E23A60D515EFD3ED",
+  "version": "1.0.46",
+  "notes": "1.0.46 — Üstten açılır kapağın altındaki kenarlar otomatik PVC alır; çizimde silinen gövde parçaları kenar kapatmış sayılmaz. Çizimden gelen parçalarda elle verilen PVC korunur."
 }
