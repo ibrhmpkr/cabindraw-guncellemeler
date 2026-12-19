@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.49.cfxupdate",
-  "sha256": "B6DDC5790615BDB9E35C806B09E3BC231A74EDD0F9D89FA8F7CD1B0EB5EB7027",
-  "version": "1.0.49",
-  "notes": "1.0.49 — Optimize Et kesim haritasında yazılar CabinCut’taki gibi keskin görünür."
+  "filename": "CABINDRAW-1.0.50.cfxupdate",
+  "sha256": "EB2BFE0FD23AD7E687B0E0CC142FC321192BA04727A7416509BAB4C47223FA97",
+  "version": "1.0.50",
+  "notes": "1.0.50 — Optimize Et kapanırken çıkan \"Method not found\" hatası giderildi; kesim planı yeniden kaydedilir."
 }
