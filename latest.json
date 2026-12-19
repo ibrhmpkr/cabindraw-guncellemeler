@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.47.cfxupdate",
-  "sha256": "74CF7C230CB001B75D51C8C13077C05FE3B9117A4EB98E8EBDEEBF4187F9954D",
-  "version": "1.0.47",
-  "notes": "1.0.47 — Çizim ve 3B görünümdeki desen yönü kesim listesindeki boy/en ile aynı. Optimize Et listesinde Parça adı dolu gelir. Parametreler değişmediyse kaydetme sorusu sorulmaz; CabinCut soruları program renklerinde."
+  "filename": "CABINDRAW-1.0.48.cfxupdate",
+  "sha256": "389C761D78E8B12A953ADC191301046D5649C38D50203CBDD5108B6346C84F73",
+  "version": "1.0.48",
+  "notes": "1.0.48 — Proje dosyasıyla açılışta eski arayüz ve beyaz ekran görünmez; program çizim alanı hazır olunca açılır."
 }
