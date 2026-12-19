@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.48.cfxupdate",
-  "sha256": "389C761D78E8B12A953ADC191301046D5649C38D50203CBDD5108B6346C84F73",
-  "version": "1.0.48",
-  "notes": "1.0.48 — Proje dosyasıyla açılışta eski arayüz ve beyaz ekran görünmez; program çizim alanı hazır olunca açılır."
+  "filename": "CABINDRAW-1.0.49.cfxupdate",
+  "sha256": "B6DDC5790615BDB9E35C806B09E3BC231A74EDD0F9D89FA8F7CD1B0EB5EB7027",
+  "version": "1.0.49",
+  "notes": "1.0.49 — Optimize Et kesim haritasında yazılar CabinCut’taki gibi keskin görünür."
 }
