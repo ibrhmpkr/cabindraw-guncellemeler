@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.44.cfxupdate",
-  "sha256": "0C81E3691D3534E90E67F8E2ED92A1550FFA56BDAC7B855605E665BA5814F2DE",
-  "version": "1.0.44",
-  "notes": "1.0.44 — Yatay panel üstten açılır kapağa dönüştürülebilir. Kapak menteşesi sol, sağ, üst veya alt kenara konabilir; seçim korunur. Açılışta çizim numarası güncel sayaçla gösterilir."
+  "filename": "CABINDRAW-1.0.45.cfxupdate",
+  "sha256": "538BAA5C32D040B52308DFCAFD94AB9B502F773D38F19A3AD8CEBC656C48E493",
+  "version": "1.0.45",
+  "notes": "1.0.45 — Döndürme yeniden akıcı. Açılış gölgesi CabinPro ile aynı. Yatay tabladan yapılan kapak kesimde doğru yönde. CabinCut 1.48; Optimize Et listesinde Parça adı sütunu; CabinCut hata verince kapanır ve güncel listeyi açar."
 }
