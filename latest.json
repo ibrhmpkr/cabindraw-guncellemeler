@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.46.cfxupdate",
-  "sha256": "B5D923A81243F12DA7C7EA7C06D1A00C344F0FBF649E6882E23A60D515EFD3ED",
-  "version": "1.0.46",
-  "notes": "1.0.46 — Üstten açılır kapağın altındaki kenarlar otomatik PVC alır; çizimde silinen gövde parçaları kenar kapatmış sayılmaz. Çizimden gelen parçalarda elle verilen PVC korunur."
+  "filename": "CABINDRAW-1.0.47.cfxupdate",
+  "sha256": "74CF7C230CB001B75D51C8C13077C05FE3B9117A4EB98E8EBDEEBF4187F9954D",
+  "version": "1.0.47",
+  "notes": "1.0.47 — Çizim ve 3B görünümdeki desen yönü kesim listesindeki boy/en ile aynı. Optimize Et listesinde Parça adı dolu gelir. Parametreler değişmediyse kaydetme sorusu sorulmaz; CabinCut soruları program renklerinde."
 }
