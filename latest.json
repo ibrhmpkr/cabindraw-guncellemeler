@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.42.cfxupdate",
-  "sha256": "74310385282D85BE8A396A0EE053B017DD987637785C7A026D9C39E55DBE02E1",
-  "version": "1.0.42",
-  "notes": "1.0.42 — Katalog, ayarlar ve otomatik kayıtlar programın Veriler klasörüne geçirilir. Eski kayıtlar yedeklenerek korunur. Tarayıcının 10 MB kayıt sınırı kaldırılır."
+  "filename": "CABINDRAW-1.0.43.cfxupdate",
+  "sha256": "F730B3CDFBB76398ED17FDCCFC6A6C2E30BC822F7CE8826860E1B6FF0577C4EA",
+  "version": "1.0.43",
+  "notes": "1.0.43 — Çizimde silinen sol/sağ yan ve üst/alt tabla artık kesim listesine ve SCX çıktısına girmez."
 }
