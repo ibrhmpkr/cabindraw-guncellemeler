@@ -1,6 +1,6 @@
 {
-  "filename": "CABINDRAW-1.0.43.cfxupdate",
-  "sha256": "F730B3CDFBB76398ED17FDCCFC6A6C2E30BC822F7CE8826860E1B6FF0577C4EA",
-  "version": "1.0.43",
-  "notes": "1.0.43 — Çizimde silinen sol/sağ yan ve üst/alt tabla artık kesim listesine ve SCX çıktısına girmez."
+  "filename": "CABINDRAW-1.0.44.cfxupdate",
+  "sha256": "0C81E3691D3534E90E67F8E2ED92A1550FFA56BDAC7B855605E665BA5814F2DE",
+  "version": "1.0.44",
+  "notes": "1.0.44 — Yatay panel üstten açılır kapağa dönüştürülebilir. Kapak menteşesi sol, sağ, üst veya alt kenara konabilir; seçim korunur. Açılışta çizim numarası güncel sayaçla gösterilir."
 }
